@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a5f); /* Thêm gradient nền */
+  color: #f0f0f0; /* Đổi màu chữ */
+  border-radius: 10px; /* Bo góc */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Thêm đổ bóng */
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  transition: transform 0.3s ease; /* Thêm hiệu ứng khi hover */
+}
+
+.App-logo:hover {
+  transform: scale(1.1); /* Phóng to khi hover */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #1e1e2f;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 40px; /* Thêm khoảng cách bên trong */
+  border: 2px solid #ff6f61; /* Thêm viền */
+}
+
+.App-link {
+  color: #ff6f61;
+  font-weight: bold; /* Tăng độ đậm của chữ */
+  text-decoration: none; /* Bỏ gạch chân */
+  transition: color 0.3s ease; /* Thêm hiệu ứng khi hover */
+}
+
+.App-link:hover {
+  color: #ffa07a; /* Đổi màu khi hover */
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
